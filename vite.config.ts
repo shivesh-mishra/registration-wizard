@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base:"/registration-wizard/"
+  base: process.env.VERCEL === '1' ? "/" : "/registration-wizard/",
 })
